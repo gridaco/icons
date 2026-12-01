@@ -1765,6 +1765,14 @@
       }
     },
     {
+      "name": "devin",
+      "file": "src/devin.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
+      }
+    },
+    {
       "name": "devto-dark",
       "file": "src/devto-dark.svg",
       "properties": {
@@ -1850,6 +1858,38 @@
       "properties": {
         "theme": "light",
         "kind": "symbol"
+      }
+    },
+    {
+      "name": "docker-new-dark",
+      "file": "src/docker-new-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "docker-new-light",
+      "file": "src/docker-new-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "docker-new-wordmark-dark",
+      "file": "src/docker-new-wordmark-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "docker-new-wordmark-light",
+      "file": "src/docker-new-wordmark-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "wordmark"
       }
     },
     {
@@ -2607,6 +2647,30 @@
     {
       "name": "front",
       "file": "src/front.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "fx-wordmark-dark",
+      "file": "src/fx-wordmark-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "fx-wordmark-light",
+      "file": "src/fx-wordmark-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "fx",
+      "file": "src/fx.svg",
       "properties": {
         "theme": "light",
         "kind": "symbol"
@@ -3581,6 +3645,22 @@
       }
     },
     {
+      "name": "jcode-dark",
+      "file": "src/jcode-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "jcode-light",
+      "file": "src/jcode-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
+      }
+    },
+    {
       "name": "jest",
       "file": "src/jest.svg",
       "properties": {
@@ -3738,6 +3818,30 @@
       "properties": {
         "theme": "light",
         "kind": "wordmark"
+      }
+    },
+    {
+      "name": "kiro-wordmark-dark",
+      "file": "src/kiro-wordmark-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "kiro-wordmark-light",
+      "file": "src/kiro-wordmark-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "kiro",
+      "file": "src/kiro.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
       }
     },
     {
@@ -4751,6 +4855,14 @@
     {
       "name": "mulesoft",
       "file": "src/mulesoft.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "muse",
+      "file": "src/muse.svg",
       "properties": {
         "theme": "light",
         "kind": "symbol"

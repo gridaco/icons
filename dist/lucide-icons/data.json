@@ -54,20 +54,6 @@
       ]
     },
     {
-      "name": "accessibility",
-      "file": "src/accessibility.svg",
-      "properties": {},
-      "description": "Stylized human figure seated in a wheelchair representing disability or accessibility.",
-      "tags": [
-        "disability",
-        "disabled",
-        "dda",
-        "wheelchair",
-        "accessibility",
-        "medical"
-      ]
-    },
-    {
       "name": "activity",
       "file": "src/activity.svg",
       "properties": {},
@@ -676,6 +662,21 @@
       ]
     },
     {
+      "name": "app-window-mac-minus",
+      "file": "src/app-window-mac-minus.svg",
+      "properties": {}
+    },
+    {
+      "name": "app-window-mac-plus",
+      "file": "src/app-window-mac-plus.svg",
+      "properties": {}
+    },
+    {
+      "name": "app-window-mac-x",
+      "file": "src/app-window-mac-x.svg",
+      "properties": {}
+    },
+    {
       "name": "app-window-mac",
       "file": "src/app-window-mac.svg",
       "properties": {},
@@ -695,8 +696,18 @@
       ]
     },
     {
+      "name": "app-window-minus",
+      "file": "src/app-window-minus.svg",
+      "properties": {}
+    },
+    {
       "name": "app-window-plus",
       "file": "src/app-window-plus.svg",
+      "properties": {}
+    },
+    {
+      "name": "app-window-x",
+      "file": "src/app-window-x.svg",
       "properties": {}
     },
     {
@@ -2171,6 +2182,11 @@
       ]
     },
     {
+      "name": "balcony",
+      "file": "src/balcony.svg",
+      "properties": {}
+    },
+    {
       "name": "ball-wave",
       "file": "src/ball-wave.svg",
       "properties": {}
@@ -2395,6 +2411,11 @@
       ]
     },
     {
+      "name": "baseball",
+      "file": "src/baseball.svg",
+      "properties": {}
+    },
+    {
       "name": "baseline",
       "file": "src/baseline.svg",
       "properties": {},
@@ -2404,6 +2425,11 @@
         "format",
         "color"
       ]
+    },
+    {
+      "name": "basketball",
+      "file": "src/basketball.svg",
+      "properties": {}
     },
     {
       "name": "bath",
@@ -2519,6 +2545,11 @@
         "connectivity",
         "devices"
       ]
+    },
+    {
+      "name": "beach-ball",
+      "file": "src/beach-ball.svg",
+      "properties": {}
     },
     {
       "name": "beaker",
@@ -2937,18 +2968,6 @@
         "forelimb",
         "curled",
         "emoji"
-      ]
-    },
-    {
-      "name": "bike",
-      "file": "src/bike.svg",
-      "properties": {},
-      "description": "Stylized representation of a bicycle showing two circular wheels and connecting linear frame elements.",
-      "tags": [
-        "bicycle",
-        "transport",
-        "trip",
-        "transportation"
       ]
     },
     {
@@ -4275,6 +4294,16 @@
       ]
     },
     {
+      "name": "bowl-chopsticks",
+      "file": "src/bowl-chopsticks.svg",
+      "properties": {}
+    },
+    {
+      "name": "bowling",
+      "file": "src/bowling.svg",
+      "properties": {}
+    },
+    {
       "name": "box-dashed",
       "file": "src/box-dashed.svg",
       "properties": {}
@@ -4321,6 +4350,16 @@
         "gaming",
         "development"
       ]
+    },
+    {
+      "name": "boxing-glove",
+      "file": "src/boxing-glove.svg",
+      "properties": {}
+    },
+    {
+      "name": "braces-sigma",
+      "file": "src/braces-sigma.svg",
+      "properties": {}
     },
     {
       "name": "braces",
@@ -6442,6 +6481,11 @@
       ]
     },
     {
+      "name": "chevrons-down-up-offset",
+      "file": "src/chevrons-down-up-offset.svg",
+      "properties": {}
+    },
+    {
       "name": "chevrons-down-up",
       "file": "src/chevrons-down-up.svg",
       "properties": {},
@@ -6545,6 +6589,11 @@
         "arrows",
         "gaming"
       ]
+    },
+    {
+      "name": "chevrons-right-left-offset",
+      "file": "src/chevrons-right-left-offset.svg",
+      "properties": {}
     },
     {
       "name": "chevrons-right-left",
@@ -7182,6 +7231,11 @@
     {
       "name": "circle-letter-z",
       "file": "src/circle-letter-z.svg",
+      "properties": {}
+    },
+    {
+      "name": "circle-list",
+      "file": "src/circle-list.svg",
       "properties": {}
     },
     {
@@ -8390,6 +8444,16 @@
         "gamble",
         "gaming"
       ]
+    },
+    {
+      "name": "columns-2-plus-left",
+      "file": "src/columns-2-plus-left.svg",
+      "properties": {}
+    },
+    {
+      "name": "columns-2-plus-right",
+      "file": "src/columns-2-plus-right.svg",
+      "properties": {}
     },
     {
       "name": "columns-2",
@@ -9730,6 +9794,11 @@
       ]
     },
     {
+      "name": "display-port",
+      "file": "src/display-port.svg",
+      "properties": {}
+    },
+    {
       "name": "divide",
       "file": "src/divide.svg",
       "properties": {},
@@ -10312,6 +10381,11 @@
     {
       "name": "eject",
       "file": "src/eject.svg",
+      "properties": {}
+    },
+    {
+      "name": "elevator",
+      "file": "src/elevator.svg",
       "properties": {}
     },
     {
@@ -11371,6 +11445,11 @@
       ]
     },
     {
+      "name": "file-text-sparkles",
+      "file": "src/file-text-sparkles.svg",
+      "properties": {}
+    },
+    {
       "name": "file-text",
       "file": "src/file-text.svg",
       "properties": {},
@@ -12399,6 +12478,16 @@
       ]
     },
     {
+      "name": "football-helmet",
+      "file": "src/football-helmet.svg",
+      "properties": {}
+    },
+    {
+      "name": "football",
+      "file": "src/football.svg",
+      "properties": {}
+    },
+    {
       "name": "footprints",
       "file": "src/footprints.svg",
       "properties": {},
@@ -13109,6 +13198,11 @@
       ]
     },
     {
+      "name": "globe-clock",
+      "file": "src/globe-clock.svg",
+      "properties": {}
+    },
+    {
       "name": "globe-code",
       "file": "src/globe-code.svg",
       "properties": {}
@@ -13213,6 +13307,11 @@
         "bullseye",
         "gaming"
       ]
+    },
+    {
+      "name": "golf-ball",
+      "file": "src/golf-ball.svg",
+      "properties": {}
     },
     {
       "name": "gpu",
@@ -14546,6 +14645,11 @@
       ]
     },
     {
+      "name": "ice-skate",
+      "file": "src/ice-skate.svg",
+      "properties": {}
+    },
+    {
       "name": "id-card-lanyard",
       "file": "src/id-card-lanyard.svg",
       "properties": {},
@@ -14647,6 +14751,11 @@
         "multimedia",
         "files"
       ]
+    },
+    {
+      "name": "image-sparkles",
+      "file": "src/image-sparkles.svg",
+      "properties": {}
     },
     {
       "name": "image-up",
@@ -15910,27 +16019,34 @@
       ]
     },
     {
-      "name": "link-2-off",
-      "file": "src/link-2-off.svg",
-      "properties": {},
-      "description": "Chain links crossed by a diagonal slash representing unlinking or disconnection.",
-      "tags": [
-        "unchain",
-        "chain",
-        "text"
-      ]
+      "name": "link-broken",
+      "file": "src/link-broken.svg",
+      "properties": {}
     },
     {
-      "name": "link-2",
-      "file": "src/link-2.svg",
-      "properties": {},
-      "description": "Two interconnected oval shapes joined by a horizontal bar, representing a hyperlink or chain link.",
-      "tags": [
-        "chain",
-        "url",
-        "text",
-        "account"
-      ]
+      "name": "link-horizontal-broken",
+      "file": "src/link-horizontal-broken.svg",
+      "properties": {}
+    },
+    {
+      "name": "link-horizontal-off",
+      "file": "src/link-horizontal-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "link-horizontal",
+      "file": "src/link-horizontal.svg",
+      "properties": {}
+    },
+    {
+      "name": "link-interlocked",
+      "file": "src/link-interlocked.svg",
+      "properties": {}
+    },
+    {
+      "name": "link-off",
+      "file": "src/link-off.svg",
+      "properties": {}
     },
     {
       "name": "link",
@@ -16252,6 +16368,11 @@
         "playback",
         "multimedia"
       ]
+    },
+    {
+      "name": "list-x-corner",
+      "file": "src/list-x-corner.svg",
+      "properties": {}
     },
     {
       "name": "list-x",
@@ -16619,6 +16740,11 @@
         "lens",
         "mail"
       ]
+    },
+    {
+      "name": "mail-send",
+      "file": "src/mail-send.svg",
+      "properties": {}
     },
     {
       "name": "mail-x",
@@ -20156,16 +20282,74 @@
       "properties": {}
     },
     {
-      "name": "person-standing",
-      "file": "src/person-standing.svg",
-      "properties": {},
-      "description": "Stylized silhouette of a standing human figure representing a person or user.",
-      "tags": [
-        "people",
-        "human",
-        "accessibility",
-        "stick figure"
-      ]
+      "name": "person-arms-spread",
+      "file": "src/person-arms-spread.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-cycling",
+      "file": "src/person-cycling.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-ellipse",
+      "file": "src/person-ellipse.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-height",
+      "file": "src/person-height.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-running",
+      "file": "src/person-running.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-sitting",
+      "file": "src/person-sitting.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-swimming",
+      "file": "src/person-swimming.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-walking-cane",
+      "file": "src/person-walking-cane.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-walking-stick",
+      "file": "src/person-walking-stick.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-walking",
+      "file": "src/person-walking.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-wheelchair-mobility",
+      "file": "src/person-wheelchair-mobility.svg",
+      "properties": {}
+    },
+    {
+      "name": "person-wheelchair",
+      "file": "src/person-wheelchair.svg",
+      "properties": {}
+    },
+    {
+      "name": "person",
+      "file": "src/person.svg",
+      "properties": {}
+    },
+    {
+      "name": "persons-holding-hands",
+      "file": "src/persons-holding-hands.svg",
+      "properties": {}
     },
     {
       "name": "phi",
@@ -20546,6 +20730,11 @@
         "transportation",
         "travel"
       ]
+    },
+    {
+      "name": "plane-off",
+      "file": "src/plane-off.svg",
+      "properties": {}
     },
     {
       "name": "plane-takeoff",
@@ -21475,6 +21664,16 @@
       ]
     },
     {
+      "name": "rectangle-horizontal-play",
+      "file": "src/rectangle-horizontal-play.svg",
+      "properties": {}
+    },
+    {
+      "name": "rectangle-horizontal-plus",
+      "file": "src/rectangle-horizontal-plus.svg",
+      "properties": {}
+    },
+    {
       "name": "rectangle-horizontal",
       "file": "src/rectangle-horizontal.svg",
       "properties": {},
@@ -21488,11 +21687,6 @@
         "shapes",
         "design"
       ]
-    },
-    {
-      "name": "rectangle-landscape-play",
-      "file": "src/rectangle-landscape-play.svg",
-      "properties": {}
     },
     {
       "name": "rectangle-vertical",
@@ -22090,6 +22284,16 @@
         "connectivity",
         "home"
       ]
+    },
+    {
+      "name": "rows-2-plus-bottom",
+      "file": "src/rows-2-plus-bottom.svg",
+      "properties": {}
+    },
+    {
+      "name": "rows-2-plus-top",
+      "file": "src/rows-2-plus-top.svg",
+      "properties": {}
     },
     {
       "name": "rows-2",
@@ -22792,6 +22996,11 @@
     {
       "name": "screw",
       "file": "src/screw.svg",
+      "properties": {}
+    },
+    {
+      "name": "screwdriver",
+      "file": "src/screwdriver.svg",
       "properties": {}
     },
     {
@@ -24202,6 +24411,11 @@
         "multimedia",
         "arrows"
       ]
+    },
+    {
+      "name": "shuttlecock",
+      "file": "src/shuttlecock.svg",
+      "properties": {}
     },
     {
       "name": "sigma",
@@ -25858,6 +26072,11 @@
       ]
     },
     {
+      "name": "square-list",
+      "file": "src/square-list.svg",
+      "properties": {}
+    },
+    {
       "name": "square-menu",
       "file": "src/square-menu.svg",
       "properties": {},
@@ -26323,6 +26542,51 @@
       ]
     },
     {
+      "name": "square-text-align-bottom-center",
+      "file": "src/square-text-align-bottom-center.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-bottom-left",
+      "file": "src/square-text-align-bottom-left.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-bottom-right",
+      "file": "src/square-text-align-bottom-right.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-middle-center",
+      "file": "src/square-text-align-middle-center.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-middle-left",
+      "file": "src/square-text-align-middle-left.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-middle-right",
+      "file": "src/square-text-align-middle-right.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-top-center",
+      "file": "src/square-text-align-top-center.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-top-left",
+      "file": "src/square-text-align-top-left.svg",
+      "properties": {}
+    },
+    {
+      "name": "square-text-align-top-right",
+      "file": "src/square-text-align-top-right.svg",
+      "properties": {}
+    },
+    {
       "name": "square-text",
       "file": "src/square-text.svg",
       "properties": {}
@@ -26502,6 +26766,16 @@
       ]
     },
     {
+      "name": "stairs-arrow-down-left",
+      "file": "src/stairs-arrow-down-left.svg",
+      "properties": {}
+    },
+    {
+      "name": "stairs-arrow-up-right",
+      "file": "src/stairs-arrow-up-right.svg",
+      "properties": {}
+    },
+    {
       "name": "stamp",
       "file": "src/stamp.svg",
       "properties": {},
@@ -26585,6 +26859,11 @@
         "emoji",
         "gaming"
       ]
+    },
+    {
+      "name": "steering-wheel",
+      "file": "src/steering-wheel.svg",
+      "properties": {}
     },
     {
       "name": "step-back",
@@ -27291,6 +27570,11 @@
       ]
     },
     {
+      "name": "table-tennis",
+      "file": "src/table-tennis.svg",
+      "properties": {}
+    },
+    {
       "name": "table",
       "file": "src/table.svg",
       "properties": {},
@@ -27545,6 +27829,11 @@
         "development",
         "tools"
       ]
+    },
+    {
+      "name": "tennis-ball",
+      "file": "src/tennis-ball.svg",
+      "properties": {}
     },
     {
       "name": "tent-tree",
@@ -28452,6 +28741,11 @@
       ]
     },
     {
+      "name": "train-high-speed",
+      "file": "src/train-high-speed.svg",
+      "properties": {}
+    },
+    {
       "name": "train-track",
       "file": "src/train-track.svg",
       "properties": {},
@@ -28490,6 +28784,11 @@
         "medical",
         "accessibility"
       ]
+    },
+    {
+      "name": "trash-leaf",
+      "file": "src/trash-leaf.svg",
+      "properties": {}
     },
     {
       "name": "trash-off",
@@ -29013,28 +29312,6 @@
         "institute",
         "buildings",
         "navigation"
-      ]
-    },
-    {
-      "name": "unlink-2",
-      "file": "src/unlink-2.svg",
-      "properties": {},
-      "description": "Interlocking chain links crossed by a diagonal slash indicating removal or unlinking.",
-      "tags": [
-        "url",
-        "unchain",
-        "text"
-      ]
-    },
-    {
-      "name": "unlink",
-      "file": "src/unlink.svg",
-      "properties": {},
-      "description": "Two linked ovals separated by a break line representing the removal of a hyperlink association.",
-      "tags": [
-        "url",
-        "unchain",
-        "text"
       ]
     },
     {
