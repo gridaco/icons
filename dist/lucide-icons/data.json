@@ -4813,6 +4813,16 @@
       ]
     },
     {
+      "name": "bug-stop",
+      "file": "src/bug-stop.svg",
+      "properties": {}
+    },
+    {
+      "name": "bug-x",
+      "file": "src/bug-x.svg",
+      "properties": {}
+    },
+    {
       "name": "bug",
       "file": "src/bug.svg",
       "properties": {},
@@ -5298,6 +5308,11 @@
       ]
     },
     {
+      "name": "calendar-rss",
+      "file": "src/calendar-rss.svg",
+      "properties": {}
+    },
+    {
       "name": "calendar-search",
       "file": "src/calendar-search.svg",
       "properties": {},
@@ -5400,6 +5415,16 @@
         "events",
         "time"
       ]
+    },
+    {
+      "name": "camcorder-off",
+      "file": "src/camcorder-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "camcorder",
+      "file": "src/camcorder.svg",
+      "properties": {}
     },
     {
       "name": "camera-off",
@@ -13549,6 +13574,21 @@
       ]
     },
     {
+      "name": "grid-lines-horizontal",
+      "file": "src/grid-lines-horizontal.svg",
+      "properties": {}
+    },
+    {
+      "name": "grid-lines-vertical",
+      "file": "src/grid-lines-vertical.svg",
+      "properties": {}
+    },
+    {
+      "name": "grid-lines",
+      "file": "src/grid-lines.svg",
+      "properties": {}
+    },
+    {
       "name": "grip-horizontal",
       "file": "src/grip-horizontal.svg",
       "properties": {},
@@ -13879,6 +13919,11 @@
     {
       "name": "handle-bottom-right",
       "file": "src/handle-bottom-right.svg",
+      "properties": {}
+    },
+    {
+      "name": "hands-folded",
+      "file": "src/hands-folded.svg",
       "properties": {}
     },
     {
@@ -14567,6 +14612,11 @@
       ]
     },
     {
+      "name": "house-plus-center",
+      "file": "src/house-plus-center.svg",
+      "properties": {}
+    },
+    {
       "name": "house-plus",
       "file": "src/house-plus.svg",
       "properties": {},
@@ -14696,6 +14746,11 @@
         "multimedia",
         "files"
       ]
+    },
+    {
+      "name": "image-exclamation-point",
+      "file": "src/image-exclamation-point.svg",
+      "properties": {}
     },
     {
       "name": "image-minus",
@@ -18846,28 +18901,6 @@
       ]
     },
     {
-      "name": "navigation-2-off",
-      "file": "src/navigation-2-off.svg",
-      "properties": {},
-      "description": "A location pin symbol overlaid with a diagonal slash indicating that the navigation feature is disabled.",
-      "tags": [
-        "location",
-        "travel",
-        "navigation"
-      ]
-    },
-    {
-      "name": "navigation-2",
-      "file": "src/navigation-2.svg",
-      "properties": {},
-      "description": "Inverted teardrop shape atop a circle representing a location pin or map marker.",
-      "tags": [
-        "location",
-        "travel",
-        "navigation"
-      ]
-    },
-    {
       "name": "navigation-off",
       "file": "src/navigation-off.svg",
       "properties": {},
@@ -18877,6 +18910,16 @@
         "travel",
         "navigation"
       ]
+    },
+    {
+      "name": "navigation-vertical-off",
+      "file": "src/navigation-vertical-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "navigation-vertical",
+      "file": "src/navigation-vertical.svg",
+      "properties": {}
     },
     {
       "name": "navigation",
@@ -21689,6 +21732,11 @@
       ]
     },
     {
+      "name": "rectangle-vertical-arrow-down",
+      "file": "src/rectangle-vertical-arrow-down.svg",
+      "properties": {}
+    },
+    {
       "name": "rectangle-vertical",
       "file": "src/rectangle-vertical.svg",
       "properties": {},
@@ -23109,6 +23157,11 @@
         "text",
         "social"
       ]
+    },
+    {
+      "name": "search-sparkles",
+      "file": "src/search-sparkles.svg",
+      "properties": {}
     },
     {
       "name": "search-x",
@@ -26441,28 +26494,6 @@
       "properties": {}
     },
     {
-      "name": "square-split-horizontal",
-      "file": "src/square-split-horizontal.svg",
-      "properties": {},
-      "description": "Square divided horizontally symbolizing the action of splitting or dividing a layout.",
-      "tags": [
-        "split",
-        "divide",
-        "layout"
-      ]
-    },
-    {
-      "name": "square-split-vertical",
-      "file": "src/square-split-vertical.svg",
-      "properties": {},
-      "description": "Square shape divided vertically into two sections representing layout or content splitting.",
-      "tags": [
-        "split",
-        "divide",
-        "layout"
-      ]
-    },
-    {
       "name": "square-square",
       "file": "src/square-square.svg",
       "properties": {},
@@ -29614,6 +29645,11 @@
     {
       "name": "user-round-star",
       "file": "src/user-round-star.svg",
+      "properties": {}
+    },
+    {
+      "name": "user-round-stethoscope",
+      "file": "src/user-round-stethoscope.svg",
       "properties": {}
     },
     {

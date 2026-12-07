@@ -309,6 +309,38 @@
       }
     },
     {
+      "name": "amux-ai-dark",
+      "file": "src/amux-ai-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "amux-ai-light",
+      "file": "src/amux-ai-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "amux-ai-wordmark-dark",
+      "file": "src/amux-ai-wordmark-dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "amux-ai-wordmark-light",
+      "file": "src/amux-ai-wordmark-light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "wordmark"
+      }
+    },
+    {
       "name": "android-icon",
       "file": "src/android-icon.svg",
       "properties": {
@@ -5013,11 +5045,35 @@
       }
     },
     {
-      "name": "netlify",
-      "file": "src/netlify.svg",
+      "name": "netlify_dark",
+      "file": "src/netlify_dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "symbol"
+      }
+    },
+    {
+      "name": "netlify_light",
+      "file": "src/netlify_light.svg",
       "properties": {
         "theme": "light",
         "kind": "symbol"
+      }
+    },
+    {
+      "name": "netlify_wordmark_dark",
+      "file": "src/netlify_wordmark_dark.svg",
+      "properties": {
+        "theme": "dark",
+        "kind": "wordmark"
+      }
+    },
+    {
+      "name": "netlify_wordmark_light",
+      "file": "src/netlify_wordmark_light.svg",
+      "properties": {
+        "theme": "light",
+        "kind": "wordmark"
       }
     },
     {
