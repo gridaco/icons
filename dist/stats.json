@@ -1,14 +1,14 @@
 {
   "totals": {
-    "files": 14781,
-    "unique": 5419,
+    "files": 14800,
+    "unique": 5432,
     "icons": {
-      "files": 13643,
-      "unique": 4743
+      "files": 13655,
+      "unique": 4755
     },
     "logos": {
-      "files": 1138,
-      "unique": 676
+      "files": 1145,
+      "unique": 677
     }
   },
   "vendors": {
@@ -27,8 +27,8 @@
     "lucide-icons": {
       "name": "Lucide Icons",
       "kind": "icons",
-      "files": 2169,
-      "unique": 2169
+      "files": 2181,
+      "unique": 2181
     },
     "phosphor-icons": {
       "name": "Phosphor Icons",
@@ -45,8 +45,8 @@
     "svgl": {
       "name": "SVGL",
       "kind": "logos",
-      "files": 1138,
-      "unique": 676
+      "files": 1145,
+      "unique": 677
     }
   }
 }
