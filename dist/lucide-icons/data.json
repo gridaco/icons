@@ -2971,6 +2971,11 @@
       ]
     },
     {
+      "name": "big-wave",
+      "file": "src/big-wave.svg",
+      "properties": {}
+    },
+    {
       "name": "binary",
       "file": "src/binary.svg",
       "properties": {},
@@ -6960,6 +6965,11 @@
       ]
     },
     {
+      "name": "circle-dollar-sign-off",
+      "file": "src/circle-dollar-sign-off.svg",
+      "properties": {}
+    },
+    {
       "name": "circle-dollar-sign",
       "file": "src/circle-dollar-sign.svg",
       "properties": {},
@@ -7522,6 +7532,11 @@
       ]
     },
     {
+      "name": "circle-small-off",
+      "file": "src/circle-small-off.svg",
+      "properties": {}
+    },
+    {
       "name": "circle-small",
       "file": "src/circle-small.svg",
       "properties": {},
@@ -7632,6 +7647,11 @@
         "shape",
         "shapes"
       ]
+    },
+    {
+      "name": "circles-small",
+      "file": "src/circles-small.svg",
+      "properties": {}
     },
     {
       "name": "circuit-board",
@@ -8086,6 +8106,11 @@
         "create",
         "new"
       ]
+    },
+    {
+      "name": "clock-x",
+      "file": "src/clock-x.svg",
+      "properties": {}
     },
     {
       "name": "clock",
@@ -10225,6 +10250,11 @@
       ]
     },
     {
+      "name": "duck",
+      "file": "src/duck.svg",
+      "properties": {}
+    },
+    {
       "name": "dumbbell",
       "file": "src/dumbbell.svg",
       "properties": {},
@@ -12051,6 +12081,11 @@
       ]
     },
     {
+      "name": "folder-box",
+      "file": "src/folder-box.svg",
+      "properties": {}
+    },
+    {
       "name": "folder-check",
       "file": "src/folder-check.svg",
       "properties": {},
@@ -13746,6 +13781,11 @@
       ]
     },
     {
+      "name": "hammer-ball-peen",
+      "file": "src/hammer-ball-peen.svg",
+      "properties": {}
+    },
+    {
       "name": "hammer",
       "file": "src/hammer.svg",
       "properties": {},
@@ -14575,6 +14615,11 @@
     {
       "name": "house-cog",
       "file": "src/house-cog.svg",
+      "properties": {}
+    },
+    {
+      "name": "house-crack-ground",
+      "file": "src/house-crack-ground.svg",
       "properties": {}
     },
     {
@@ -23505,6 +23550,11 @@
       ]
     },
     {
+      "name": "shield-arrow-right-enter",
+      "file": "src/shield-arrow-right-enter.svg",
+      "properties": {}
+    },
+    {
       "name": "shield-ban",
       "file": "src/shield-ban.svg",
       "properties": {},
@@ -27544,6 +27594,11 @@
       ]
     },
     {
+      "name": "table-dictionary",
+      "file": "src/table-dictionary.svg",
+      "properties": {}
+    },
+    {
       "name": "table-of-contents",
       "file": "src/table-of-contents.svg",
       "properties": {},
@@ -29016,6 +29071,11 @@
       ]
     },
     {
+      "name": "trowel",
+      "file": "src/trowel.svg",
+      "properties": {}
+    },
+    {
       "name": "truck-electric",
       "file": "src/truck-electric.svg",
       "properties": {},
@@ -29510,6 +29570,11 @@
       ]
     },
     {
+      "name": "user-question-mark",
+      "file": "src/user-question-mark.svg",
+      "properties": {}
+    },
+    {
       "name": "user-round-arrow-left",
       "file": "src/user-round-arrow-left.svg",
       "properties": {}
@@ -29619,6 +29684,11 @@
         "subscribe",
         "account"
       ]
+    },
+    {
+      "name": "user-round-question-mark",
+      "file": "src/user-round-question-mark.svg",
+      "properties": {}
     },
     {
       "name": "user-round-search",
@@ -30118,6 +30188,11 @@
       ]
     },
     {
+      "name": "volcano",
+      "file": "src/volcano.svg",
+      "properties": {}
+    },
+    {
       "name": "volleyball",
       "file": "src/volleyball.svg",
       "properties": {},
@@ -30329,6 +30404,11 @@
         "cursors",
         "photography"
       ]
+    },
+    {
+      "name": "wardrobe",
+      "file": "src/wardrobe.svg",
+      "properties": {}
     },
     {
       "name": "warehouse-waves",
