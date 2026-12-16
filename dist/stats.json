@@ -1,10 +1,10 @@
 {
   "totals": {
-    "files": 14800,
-    "unique": 5432,
+    "files": 14816,
+    "unique": 5448,
     "icons": {
-      "files": 13655,
-      "unique": 4755
+      "files": 13671,
+      "unique": 4771
     },
     "logos": {
       "files": 1145,
@@ -27,8 +27,8 @@
     "lucide-icons": {
       "name": "Lucide Icons",
       "kind": "icons",
-      "files": 2181,
-      "unique": 2181
+      "files": 2197,
+      "unique": 2197
     },
     "phosphor-icons": {
       "name": "Phosphor Icons",
