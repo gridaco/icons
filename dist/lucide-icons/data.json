@@ -10378,6 +10378,11 @@
       ]
     },
     {
+      "name": "egg-crack",
+      "file": "src/egg-crack.svg",
+      "properties": {}
+    },
+    {
       "name": "egg-fried",
       "file": "src/egg-fried.svg",
       "properties": {},
@@ -15414,6 +15419,16 @@
       ]
     },
     {
+      "name": "laptop-minimal-off",
+      "file": "src/laptop-minimal-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "laptop-minimal-x",
+      "file": "src/laptop-minimal-x.svg",
+      "properties": {}
+    },
+    {
       "name": "laptop-minimal",
       "file": "src/laptop-minimal.svg",
       "properties": {},
@@ -15704,6 +15719,16 @@
         "emoji",
         "sustainability"
       ]
+    },
+    {
+      "name": "leather-off",
+      "file": "src/leather-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "leather",
+      "file": "src/leather.svg",
+      "properties": {}
     },
     {
       "name": "lectern",
@@ -19993,6 +20018,11 @@
         "files",
         "mail"
       ]
+    },
+    {
+      "name": "parallelogram",
+      "file": "src/parallelogram.svg",
+      "properties": {}
     },
     {
       "name": "parasol",
