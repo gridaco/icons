@@ -1,10 +1,10 @@
 {
   "totals": {
-    "files": 14816,
-    "unique": 5448,
+    "files": 14824,
+    "unique": 5455,
     "icons": {
-      "files": 13671,
-      "unique": 4771
+      "files": 13679,
+      "unique": 4778
     },
     "logos": {
       "files": 1145,
@@ -27,8 +27,8 @@
     "lucide-icons": {
       "name": "Lucide Icons",
       "kind": "icons",
-      "files": 2197,
-      "unique": 2197
+      "files": 2203,
+      "unique": 2203
     },
     "phosphor-icons": {
       "name": "Phosphor Icons",
@@ -39,8 +39,8 @@
     "octicons": {
       "name": "Primer Octicons",
       "kind": "icons",
-      "files": 782,
-      "unique": 406
+      "files": 784,
+      "unique": 407
     },
     "svgl": {
       "name": "SVGL",
