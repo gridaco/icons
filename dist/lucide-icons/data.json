@@ -2002,6 +2002,11 @@
       ]
     },
     {
+      "name": "badge-off",
+      "file": "src/badge-off.svg",
+      "properties": {}
+    },
+    {
       "name": "badge-percent",
       "file": "src/badge-percent.svg",
       "properties": {},
@@ -5166,6 +5171,16 @@
       ]
     },
     {
+      "name": "calendar-day-first",
+      "file": "src/calendar-day-first.svg",
+      "properties": {}
+    },
+    {
+      "name": "calendar-day-last",
+      "file": "src/calendar-day-last.svg",
+      "properties": {}
+    },
+    {
       "name": "calendar-days",
       "file": "src/calendar-days.svg",
       "properties": {},
@@ -5177,6 +5192,11 @@
         "event",
         "time"
       ]
+    },
+    {
+      "name": "calendar-dot",
+      "file": "src/calendar-dot.svg",
+      "properties": {}
     },
     {
       "name": "calendar-fold",
@@ -5598,6 +5618,11 @@
       ]
     },
     {
+      "name": "car-plug",
+      "file": "src/car-plug.svg",
+      "properties": {}
+    },
+    {
       "name": "car-taxi-front",
       "file": "src/car-taxi-front.svg",
       "properties": {},
@@ -5610,6 +5635,11 @@
         "journey",
         "transportation"
       ]
+    },
+    {
+      "name": "car-zap",
+      "file": "src/car-zap.svg",
+      "properties": {}
     },
     {
       "name": "car",
@@ -10376,6 +10406,11 @@
         "development",
         "photography"
       ]
+    },
+    {
+      "name": "egg-crack",
+      "file": "src/egg-crack.svg",
+      "properties": {}
     },
     {
       "name": "egg-fried",
@@ -15414,6 +15449,16 @@
       ]
     },
     {
+      "name": "laptop-minimal-off",
+      "file": "src/laptop-minimal-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "laptop-minimal-x",
+      "file": "src/laptop-minimal-x.svg",
+      "properties": {}
+    },
+    {
       "name": "laptop-minimal",
       "file": "src/laptop-minimal.svg",
       "properties": {},
@@ -15704,6 +15749,16 @@
         "emoji",
         "sustainability"
       ]
+    },
+    {
+      "name": "leather-off",
+      "file": "src/leather-off.svg",
+      "properties": {}
+    },
+    {
+      "name": "leather",
+      "file": "src/leather.svg",
+      "properties": {}
     },
     {
       "name": "lectern",
@@ -19995,6 +20050,11 @@
       ]
     },
     {
+      "name": "parallelogram",
+      "file": "src/parallelogram.svg",
+      "properties": {}
+    },
+    {
       "name": "parasol",
       "file": "src/parasol.svg",
       "properties": {},
@@ -23182,6 +23242,11 @@
     {
       "name": "search-exclamation-point",
       "file": "src/search-exclamation-point.svg",
+      "properties": {}
+    },
+    {
+      "name": "search-plus",
+      "file": "src/search-plus.svg",
       "properties": {}
     },
     {
@@ -27715,6 +27780,11 @@
       ]
     },
     {
+      "name": "tag-cog",
+      "file": "src/tag-cog.svg",
+      "properties": {}
+    },
+    {
       "name": "tag-plus",
       "file": "src/tag-plus.svg",
       "properties": {}
@@ -29469,6 +29539,11 @@
         "task",
         "account"
       ]
+    },
+    {
+      "name": "user-clock",
+      "file": "src/user-clock.svg",
+      "properties": {}
     },
     {
       "name": "user-cog",
