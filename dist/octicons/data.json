@@ -10422,6 +10422,20 @@
       ]
     },
     {
+      "name": "workflow-ai-16",
+      "file": "src/workflow-ai-16.svg",
+      "properties": {
+        "size": "16"
+      }
+    },
+    {
+      "name": "workflow-ai-24",
+      "file": "src/workflow-ai-24.svg",
+      "properties": {
+        "size": "24"
+      }
+    },
+    {
       "name": "wrap-16",
       "file": "src/wrap-16.svg",
       "properties": {
